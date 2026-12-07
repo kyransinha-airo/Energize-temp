@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+dist/
+build/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Environment and secrets (NFR-011: nothing leaves the demo environment; never commit credentials)
+.env
+*.pem
+*.key
+
+# Runtime state written by the app
+var/
+
+# Mock data is delivered separately (see docs/DATA_CONTRACT.md).
+# Keep the folder and its README in git; ignore the generated pack until the team decides
+# whether mock data is versioned here or in Blob Storage (WBS 2.2 / 10.6).
+data/*
+!data/README.md
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

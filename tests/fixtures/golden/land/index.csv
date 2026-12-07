@@ -1,0 +1,6 @@
+record_id,record_type,parcel_id,references,releases_record_id,recorded_date,file
+DEED-P17,deed,P-17,,,2010-04-01,DEED-P17.txt
+DEED-P18,deed,P-18,PL-331,,2012-05-14,DEED-P18.txt
+PL-331,plat,P-18,INS-5520,,2012-05-14,PL-331.txt
+INS-5520,instrument,P-18,,,2013-02-20,INS-5520.txt
+REL-5520-A,release,P-18,INS-5520,INS-5520,2019-09-30,

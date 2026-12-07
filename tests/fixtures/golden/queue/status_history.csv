@@ -1,0 +1,9 @@
+queue_id,effective_date,status,note
+Q-0960,2025-03-01,entered,
+Q-0960,2025-07-01,withdrawn,Applicant withdrew
+Q-0988,2025-11-03,entered,
+Q-0988,2025-11-10,active,
+Q-1003,2025-06-10,entered,
+Q-1003,2025-06-20,active,
+Q-1003,2025-08-01,suspended,Awaiting applicant deposit
+Q-1042,2026-03-02,entered,

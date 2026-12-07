@@ -1,0 +1,128 @@
+# Tariff configuration for the demonstration (NFR-010: tracks, documents, screens, limits and
+# periods live here, not in code).
+#
+# Provenance markers:
+#   [BRD]          value stated in the BRD (section given)
+#   [PLACEHOLDER]  not stated in any source document; must be agreed before the demo
+#                  (BRD section 14 dependency "Agreed tariff configuration values").
+# Tariff section IDs (TS-x.y) are placeholders until the mock tariff text is delivered (WBS 2.3).
+# Open items are tracked in docs/OPEN_QUESTIONS.md (OQ-xx).
+
+tariff_id: DEMO-TARIFF
+version: "0.1-draft"
+
+parameters:
+  FAST_TRACK_LIMIT_MW: 5.0      # [BRD 12.1] BR-001
+  PENETRATION_FACTOR: 0.15      # [BRD 12.1] BR-005
+  SHORT_CIRCUIT_FACTOR: 0.10    # [PLACEHOLDER] BR-006, OQ-04
+  REVIEW_PERIOD_BD: 10          # [BRD 12.1] BR-010
+  CURE_WINDOW_BD: 15            # [BRD 12.1] BR-011
+
+clock:
+  # Whether the receipt date is business day 1 of the review clock. The BRD's "paused on day 6"
+  # depends on this convention. [PLACEHOLDER] OQ-06
+  count_receipt_day: false
+
+document_types:
+  application_form:
+    name: Application form
+    tariff_section: TS-2.1
+  equipment_spec:
+    name: Equipment specification sheets
+    tariff_section: TS-2.2
+  single_line_diagram:
+    name: Single-line diagram with notes
+    tariff_section: TS-2.3
+  protection_settings:
+    name: Protection settings document
+    tariff_section: TS-2.4
+  site_control:
+    name: Site-control document
+    tariff_section: TS-2.5
+
+tracks:
+  - id: FAST
+    name: Fast track
+    tariff_section: TS-3.1
+    # BR-001: capacity at or below the limit is eligible (inclusive).
+    max_capacity_param: FAST_TRACK_LIMIT_MW
+    technologies: [solar, storage, solar_plus_storage]
+    export_modes: [full, limited, none]
+    # BRD 12.1 says the fast track lists SIX required documents but section 11 names only five
+    # applicant document types. [PLACEHOLDER] OQ-02
+    required_documents:
+      - application_form
+      - equipment_spec
+      - single_line_diagram
+      - protection_settings
+      - site_control
+    screens: [penetration, short_circuit, transformer]
+
+  # Further tracks (size limits per track, BRD 2.1) go here once the mock tariff defines them.
+  # An application that matches no track is routed to the engineer (FR-004).
+
+# SV-02 comparisons. Every rule cites the tariff section that a resulting deficiency will carry
+# (FR-010). Rules are skipped when a document they need is missing, because the missing document
+# is already a deficiency.
+consistency_rules:
+  - id: CR-CAPACITY
+    # Descriptions name the two values compared; a deficiency reads "<description> do not agree".
+    description: Generation capacity on the form and total inverter nameplate capacity
+    kind: form_vs_document
+    form_field: generation_capacity_mw
+    document_type: equipment_spec
+    document_field: total_nameplate_mw   # derived in code from extracted fields (config/extraction.yaml)
+    comparison: numeric_tolerance        # BR-003
+    tariff_section: TS-2.2
+  - id: CR-RELAY
+    description: Relay model in the protection settings and on the single-line diagram
+    kind: document_vs_document
+    left: {document_type: protection_settings, field: relay_model}
+    right: {document_type: single_line_diagram, field: relay_model}
+    comparison: exact
+    tariff_section: TS-2.4
+
+site_control:
+  # FR-011 / BR-004: every parcel on the proposed route must be covered by site control.
+  tariff_section: TS-2.5
+
+screens:
+  penetration:
+    name: Penetration screen
+    rule: BR-005
+    kind: aggregate            # aggregate screens get an export-limit calculation (FR-026)
+    lhs: aggregate_generation_mw
+    factor_param: PENETRATION_FACTOR
+    rhs: line_section_peak_load_mw
+    tariff_section: TS-5.1
+    enabled: true
+  short_circuit:
+    name: Short-circuit screen
+    rule: BR-006
+    kind: project
+    lhs: project_fault_contribution_ka   # source of this input is open, OQ-05
+    factor_param: SHORT_CIRCUIT_FACTOR
+    rhs: available_fault_current_ka
+    tariff_section: TS-5.2
+    enabled: true
+  transformer:
+    name: Transformer screen
+    # The BRD names this screen (12.1) but gives no rule, formula or parameter. Disabled screens
+    # report "not_evaluated" rather than pass. [PLACEHOLDER] OQ-03
+    rule: TBD
+    kind: aggregate
+    lhs: aggregate_generation_mw
+    factor_param: null
+    rhs: transformer_rating_mva
+    tariff_section: TS-5.3
+    enabled: false
+
+queue:
+  # BR-007: active projects count, and a suspended project counts until withdrawal is recorded.
+  counted_statuses: [active, suspended]
+
+letters:
+  # FR-031 / BR-016 block an "approval letter" while land rights are conflicting or unresolved,
+  # but section 10 defines no letter of that name. Which letter types the block covers is an
+  # assumption. [PLACEHOLDER] OQ-09
+  approval_letter_types: [completeness_confirmation, screen_result]

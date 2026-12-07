@@ -1,0 +1,31 @@
+{
+  "application_id": "A-1042",
+  "received_date": "2026-03-26",
+  "responds_to_letter_id": "LTR-A-1042-01",
+  "revised_form": {
+    "application_id": "A-1042",
+    "received_date": "2026-03-02",
+    "applicant_name": "Fictional Solar Co",
+    "technology": "solar_plus_storage",
+    "generation_capacity_mw": 5.0,
+    "storage_capacity_mw": 2.0,
+    "export_mode": "full",
+    "export_limit_mw": null,
+    "requested_in_service_date": "2027-06-01",
+    "feeder_id": "F-12",
+    "line_section_id": "LS-3",
+    "route_parcels": ["P-17", "P-18"],
+    "route_description": "Line extension runs from the site on P-17 north-east across P-18, inside its northern 20 m for about 150 m.",
+    "attachments": [
+      {"doc_id": "EQ-01", "document_type": "equipment_spec", "file": "EQ-01.txt"},
+      {"doc_id": "SLD-01", "document_type": "single_line_diagram", "file": "SLD-01.txt"},
+      {"doc_id": "SC-01", "document_type": "site_control", "file": "SC-01.txt"},
+      {"doc_id": "PS-01", "document_type": "protection_settings", "file": "PS-01.txt"}
+    ]
+  },
+  "attachments": [
+    {"doc_id": "PS-01", "document_type": "protection_settings", "file": "PS-01.txt"},
+    {"doc_id": "CONS-01", "document_type": "consent_letter", "file": "CONS-01.txt"}
+  ],
+  "cover_note": "Revised capacity, protection settings and pipeline consent attached."
+}

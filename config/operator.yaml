@@ -1,0 +1,14 @@
+# Operator-practice parameters (BRD section 9: "Operator practice", not tariff).
+# All three values are [PLACEHOLDER]: no source document gives them. See docs/OPEN_QUESTIONS.md.
+
+VALUE_TOLERANCE:
+  # BR-003: values agree if they differ by no more than this (difference exactly at the
+  # tolerance agrees). Whether the tolerance is absolute or relative is open, OQ-04.
+  mode: absolute
+  amount: 0.05      # [PLACEHOLDER] in the unit of the compared field (MW for capacity)
+
+AMBER_DAYS: 3       # [PLACEHOLDER] BR-014
+RED_DAYS: 1         # [PLACEHOLDER] BR-014
+
+# Contact line printed on letters (BRD section 10). [PLACEHOLDER]
+LETTER_CONTACT: "Interconnection Engineering, Demo Network Operator (fictional)"

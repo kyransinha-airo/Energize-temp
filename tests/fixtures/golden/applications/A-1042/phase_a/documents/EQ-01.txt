@@ -1,0 +1,1 @@
+Equipment specification.Inverters: 5 units, model INV-1000, rated 1.0 MW AC each.

@@ -1,0 +1,5 @@
+queue_id,application_id,line_section_id,queue_position,capacity_mw,technology,entered_queue_date,current_status
+Q-0960,,LS-3,1,2.0,solar,2025-03-01,withdrawn
+Q-0988,,LS-3,2,1.5,solar,2025-11-03,active
+Q-1003,,LS-3,3,0.8,storage,2025-06-10,suspended
+Q-1042,A-1042,LS-3,4,4.8,solar_plus_storage,2026-03-02,active

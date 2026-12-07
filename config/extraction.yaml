@@ -1,0 +1,49 @@
+# LLM-01 extraction schema per document type (FR-005).
+# Every field listed here is requested from the model; a field the document does not state is
+# returned as not found (FR-007) and becomes a "value not found" deficiency (FR-009).
+# So the mock documents must state every field below unless the scenario intends a deficiency.
+#
+# Derived fields are calculated in code from extracted fields (build rule 4: calculated values
+# never come from a model). Only "product_of" is supported for now.
+
+document_types:
+  equipment_spec:
+    fields:
+      - name: inverter_model
+        type: string
+        description: "Inverter make and model"
+      - name: inverter_count
+        type: integer
+        description: "Number of inverters"
+      - name: inverter_unit_rating_mw
+        type: number
+        unit: MW
+        description: "AC nameplate rating of one inverter"
+    derived:
+      - name: total_nameplate_mw
+        unit: MW
+        product_of: [inverter_count, inverter_unit_rating_mw]
+
+  single_line_diagram:
+    fields:
+      - name: relay_model
+        type: string
+        description: "Interconnection protection relay model"
+      - name: inverter_model
+        type: string
+        description: "Inverter model shown on the diagram"
+
+  protection_settings:
+    fields:
+      - name: relay_model
+        type: string
+        description: "Relay model the settings apply to"
+
+  site_control:
+    fields:
+      - name: instrument_type
+        type: string
+        description: "Type of site-control instrument, for example a lease"
+      - name: parcels_covered
+        type: string_list
+        description: "Parcel IDs the instrument covers"
