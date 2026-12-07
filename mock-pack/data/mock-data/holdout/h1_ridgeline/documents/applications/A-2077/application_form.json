@@ -1,0 +1,34 @@
+{
+  "application_id": "A-2077",
+  "form_version": "1.0",
+  "submitted_on": "2027-01-13",
+  "applicant": {
+    "name": "Cinder Brook Solar LLC",
+    "contact": "Authorised contact",
+    "email": "contact@example.invalid"
+  },
+  "project": {
+    "name": "Cinder Brook Solar",
+    "technology": "solar",
+    "line_section_id": "LS-7",
+    "feeder_id": "F-21",
+    "capacity_mw": 2.7,
+    "storage_power_mw": 0.0,
+    "requested_in_service_date": "2027-09-30",
+    "protection_relay_model": "T-90"
+  },
+  "route": {
+    "parcels_crossed": [
+      "P-41",
+      "P-42",
+      "P-43",
+      "P-44"
+    ]
+  },
+  "attachments": [
+    "EQ-2077.pdf",
+    "SLD-2077.pdf",
+    "PS-2077.pdf",
+    "SC-2077.pdf"
+  ]
+}

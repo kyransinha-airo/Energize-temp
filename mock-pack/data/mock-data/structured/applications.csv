@@ -1,0 +1,13 @@
+application_id,applicant_name,line_section_id,form_capacity_mw,technology,storage_mw,received_at,requested_in_service_date,status,letter_issued_on
+A-0801,Dunmore Energy Ltd,LS-3,0.5,solar,0.0,2025-11-03T09:00:00-06:00,2026-03-01,connected,
+A-0871,Hollin Wind Partners,LS-3,2.0,wind,0.0,2026-01-20T09:00:00-06:00,2026-12-31,withdrawn,
+A-0930,Tallow Creek Hydro Ltd,LS-4,3.0,hydro,0.0,2026-05-12T09:00:00-06:00,2027-02-28,deemed_complete,
+A-0975,Eastbank Storage Co.,LS-5,2.2,storage,2.2,2026-07-08T09:00:00-06:00,2027-03-31,deemed_complete,
+A-0988,Brannock Solar Ltd,LS-3,1.5,solar,0.0,2026-09-30T09:00:00-06:00,2027-04-30,deemed_complete,
+A-1003,Pellam Renewables LLC,LS-3,0.8,solar,0.0,2026-10-14T09:00:00-06:00,2027-05-31,deemed_complete,
+A-1027,Pinewater Energy LLC,LS-4,3.2,solar,0.0,2026-12-01T08:45:00-06:00,2027-05-31,deficiency_issued,2026-12-09
+A-1031,Eastbank Storage Co.,LS-5,2.5,storage,2.5,2026-12-10T10:20:00-06:00,2027-04-30,in_review,
+A-1034,Harlan Wind Cooperative,LS-1,3.6,wind,0.0,2026-12-08T13:05:00-06:00,2027-07-31,in_review,
+A-1038,Brookmere Solar LLC,LS-3,1.1,solar,0.0,2026-12-17T11:30:00-06:00,2027-05-15,in_review,
+A-1039,Tallow Creek Hydro Ltd,LS-4,1.8,hydro,0.0,2026-12-16T09:55:00-06:00,2027-06-01,in_review,
+A-1042,Larkfield Solar Partners LLC,LS-3,4.8,solar_with_storage,2.0,2026-12-14T09:10:00-06:00,2027-06-30,received,

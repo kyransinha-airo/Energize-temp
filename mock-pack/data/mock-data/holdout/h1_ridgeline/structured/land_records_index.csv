@@ -1,0 +1,6 @@
+record_id,parcel_id,record_type,recorded_on,refers_to,file
+DEED-P44,P-44,deed,2009-05-08,PL-77,holdout/h1_ridgeline/documents/land/DEED-P44.pdf
+PL-77,P-44,plat,2005-02-02,INS-8812;INS-8800,holdout/h1_ridgeline/documents/land/PL-77.pdf
+PL-77R,P-44,plat,2010-11-19,INS-8812,holdout/h1_ridgeline/documents/land/PL-77R.pdf
+INS-8812,P-44,easement,2005-01-06,,holdout/h1_ridgeline/documents/land/INS-8812.pdf
+REL-8812-B,P-44,release,2014-06-14,INS-8812,holdout/h1_ridgeline/documents/land/REL-8812-B.pdf

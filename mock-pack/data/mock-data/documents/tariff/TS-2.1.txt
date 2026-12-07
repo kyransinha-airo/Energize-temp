@@ -1,0 +1,10 @@
+Calder Valley Network Operator - Connection Tariff
+Section 2.1: Review tracks
+
+The operator assigns each application to exactly one review track using the larger of the capacity stated on the application form and the capacity verified from the equipment specification.
+
+Fast track: applications with capacity of 5.0 MW or less. Capacity exactly at the limit is eligible.
+Standard track: applications above 5.0 MW and up to 20.0 MW.
+Applications above 20.0 MW, or that match no track, are referred to the interconnection engineer.
+
+FICTIONAL - DEMO DATA ONLY

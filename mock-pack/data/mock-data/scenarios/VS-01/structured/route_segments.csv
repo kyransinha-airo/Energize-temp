@@ -1,0 +1,3 @@
+application_id,segment_id,parcel_id,from_station,to_station,offset_from_north_boundary_ft
+A-1060,R-51a,P-51,0+00,3+10,150
+A-1060,R-52a,P-52,0+00,2+40,130

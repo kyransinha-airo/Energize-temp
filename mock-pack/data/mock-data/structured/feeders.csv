@@ -1,0 +1,5 @@
+feeder_id,substation,transformer_rating_mva,nominal_voltage_kv
+F-10,Calder North,16.0,12.47
+F-12,Calder North,20.0,12.47
+F-14,Harlan South,25.0,12.47
+F-16,Tolland Ford,12.0,12.47

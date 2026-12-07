@@ -1,0 +1,8 @@
+Calder Valley Network Operator - Connection Tariff
+Section 3.3: Site control
+
+Site control documents shall cover every parcel on the proposed route. A parcel touched only at a corner point counts as crossed.
+
+Where site control does not cover a crossed parcel, the operator records a deficiency and retrieves the recorded instruments for that parcel under section 6.1.
+
+FICTIONAL - DEMO DATA ONLY

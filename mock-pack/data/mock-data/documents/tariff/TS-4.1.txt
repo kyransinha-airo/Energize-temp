@@ -1,0 +1,6 @@
+Calder Valley Network Operator - Connection Tariff
+Section 4.1: Penetration screen
+
+The penetration screen passes if aggregate generation on the line section is at or below 0.15 times the peak load of the line section. Exactly at the limit passes.
+
+FICTIONAL - DEMO DATA ONLY

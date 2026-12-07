@@ -1,0 +1,7 @@
+application_id,segment_id,parcel_id,from_station,to_station,offset_from_south_boundary_ft
+A-2077,R-41a,P-41,0+00,2+00,90
+A-2077,R-42a,P-42,0+00,3+00,85
+A-2077,R-43a,P-43,0+00,1+20,70
+A-2077,R-44a,P-44,0+00,2+50,60
+A-2077,R-44b,P-44,2+50,4+50,10
+A-2077,R-44c,P-44,4+50,6+00,60

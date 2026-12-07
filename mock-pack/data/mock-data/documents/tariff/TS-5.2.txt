@@ -1,0 +1,8 @@
+Calder Valley Network Operator - Connection Tariff
+Section 5.2: Cure window
+
+The applicant shall cure all deficiencies within fifteen (15) business days from the issue of the deficiency letter. The first business day after the issue date is day 1 of the window. A response on the last day of the window is in time.
+
+A follow-up deficiency letter does not restart the cure window unless it raises a new deficiency. A new deficiency starts a fresh window for that item only.
+
+FICTIONAL - DEMO DATA ONLY

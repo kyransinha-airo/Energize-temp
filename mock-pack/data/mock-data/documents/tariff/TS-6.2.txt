@@ -1,0 +1,8 @@
+Calder Valley Network Operator - Connection Tariff
+Section 6.2: Study path after a failed screen
+
+After a failed aggregate screen the operator recommends supplemental review, an export-limited option or full study. An earlier study is applicable only if it covers the same line section and no queue-ahead change has occurred since its date. A queue change on the study date makes the study not applicable.
+
+A planned upgrade counts toward a recommendation only if its in-service date is on or before the applicant's requested in-service date. Where no earlier study covers the line section, the operator recommends full study.
+
+FICTIONAL - DEMO DATA ONLY

@@ -1,0 +1,5 @@
+correspondence_id,queue_id,document_date,direction,subject,file
+CORR-0871-A,Q-0871,2026-02-27,received,Request to withdraw,documents/queue/CORR-0871-A.pdf
+CORR-0988-A,Q-0988,2026-10-06,sent,Acknowledgement of application,documents/queue/CORR-0988-A.pdf
+CORR-1003-A,Q-1003,2026-11-02,received,Request to suspend review,documents/queue/CORR-1003-A.pdf
+CORR-1003-B,Q-1003,2026-11-12,received,Request to withdraw,documents/queue/CORR-1003-B.pdf

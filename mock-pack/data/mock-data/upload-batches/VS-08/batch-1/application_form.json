@@ -1,0 +1,34 @@
+{
+  "application_id": "A-1042",
+  "form_version": "1.1",
+  "submitted_on": "2027-01-08",
+  "applicant": {
+    "name": "Larkfield Solar Partners LLC",
+    "contact": "Tomas Reyes",
+    "email": "t.reyes@example.invalid"
+  },
+  "project": {
+    "name": "Larkfield Ridge Solar and Storage Project",
+    "technology": "solar_with_storage",
+    "line_section_id": "LS-3",
+    "feeder_id": "F-12",
+    "capacity_mw": 5.0,
+    "storage_power_mw": 2.0,
+    "requested_in_service_date": "2027-06-30",
+    "protection_relay_model": "R-60"
+  },
+  "route": {
+    "parcels_crossed": [
+      "P-16",
+      "P-17",
+      "P-18",
+      "P-19",
+      "P-20"
+    ]
+  },
+  "attachments": [
+    "PS-1042-R2.pdf",
+    "SLD-1042-C.pdf",
+    "CNS-1042-02.pdf"
+  ]
+}

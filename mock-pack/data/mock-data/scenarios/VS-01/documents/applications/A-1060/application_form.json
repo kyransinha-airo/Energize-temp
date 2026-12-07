@@ -1,0 +1,33 @@
+{
+  "application_id": "A-1060",
+  "form_version": "1.0",
+  "submitted_on": "2026-12-15",
+  "applicant": {
+    "name": "Quarry Hill Solar LLC",
+    "contact": "Authorised contact",
+    "email": "contact@example.invalid"
+  },
+  "project": {
+    "name": "Quarry Hill Solar Project",
+    "technology": "solar",
+    "line_section_id": "LS-6",
+    "feeder_id": "F-14",
+    "capacity_mw": 3.4,
+    "storage_power_mw": 0.0,
+    "requested_in_service_date": "2027-06-30",
+    "protection_relay_model": "R-60"
+  },
+  "route": {
+    "parcels_crossed": [
+      "P-51",
+      "P-52"
+    ]
+  },
+  "attachments": [
+    "EQ-1060.pdf",
+    "SLD-1060.pdf",
+    "PS-1060.pdf",
+    "SC-1060.pdf",
+    "FEE-1060.pdf"
+  ]
+}

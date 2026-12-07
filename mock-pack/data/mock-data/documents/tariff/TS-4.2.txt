@@ -1,0 +1,6 @@
+Calder Valley Network Operator - Connection Tariff
+Section 4.2: Short-circuit screen
+
+The short-circuit screen passes if the fault current contribution of the project at the point of connection is at or below 0.10 times the available fault current of the line section. Exactly at the limit passes.
+
+FICTIONAL - DEMO DATA ONLY

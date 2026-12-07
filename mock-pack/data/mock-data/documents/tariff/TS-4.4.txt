@@ -1,0 +1,6 @@
+Calder Valley Network Operator - Connection Tariff
+Section 4.4: Aggregate generation
+
+Aggregate generation on a line section is the sum of existing generation, every queue-ahead project with active status, and the project under review. A project marked suspended counts as active until the connection queue records its withdrawal. Projects behind the applicant in the queue, withdrawn projects and completed projects (already in the existing generation register) are not counted again.
+
+FICTIONAL - DEMO DATA ONLY

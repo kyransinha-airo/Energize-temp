@@ -1,0 +1,7 @@
+generation_id,line_section_id,name,capacity_mw,technology,in_service_date,queue_id
+GEN-0390,LS-4,Tallow Creek Hydro,1.4,hydro,2011-08-15,
+GEN-0412,LS-3,Millrace Hydro,0.7,hydro,2014-05-01,
+GEN-0455,LS-3,Dunmore Solar,0.5,solar,2025-11-21,Q-0801
+GEN-0470,LS-5,Eastbank Wind,1.1,wind,2019-03-12,
+GEN-0510,LS-6,Quarry Hill Landfill Gas,0.6,biogas,2016-10-05,
+GEN-0620,LS-9,Marsh Lane Micro-hydro,0.5,hydro,2018-06-30,

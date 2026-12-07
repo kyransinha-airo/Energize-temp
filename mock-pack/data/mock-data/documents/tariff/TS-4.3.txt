@@ -1,0 +1,6 @@
+Calder Valley Network Operator - Connection Tariff
+Section 4.3: Transformer screen
+
+The transformer screen passes if aggregate generation on the line section is at or below 0.60 times the rating of the substation transformer serving the feeder. Exactly at the limit passes.
+
+FICTIONAL - DEMO DATA ONLY

@@ -1,0 +1,33 @@
+{
+  "application_id": "A-1061",
+  "form_version": "1.0",
+  "submitted_on": "2026-12-15",
+  "applicant": {
+    "name": "Marsh Lane Energy Ltd",
+    "contact": "Authorised contact",
+    "email": "contact@example.invalid"
+  },
+  "project": {
+    "name": "Marsh Lane Solar Project",
+    "technology": "solar",
+    "line_section_id": "LS-9",
+    "feeder_id": "F-16",
+    "capacity_mw": 4.9,
+    "storage_power_mw": 0.0,
+    "requested_in_service_date": "2027-06-30",
+    "protection_relay_model": "R-45"
+  },
+  "route": {
+    "parcels_crossed": [
+      "P-61",
+      "P-62"
+    ]
+  },
+  "attachments": [
+    "EQ-1061.pdf",
+    "SLD-1061.pdf",
+    "PS-1061.pdf",
+    "SC-1061.pdf",
+    "FEE-1061.pdf"
+  ]
+}

@@ -1,0 +1,5 @@
+upgrade_id,line_section_id,description,in_service_date,status
+CP-41,LS-4,Reconductor LS-4 north span,2027-03-01,approved
+CP-48,LS-3,Capacitor bank at LS-3 midpoint,2027-02-15,cancelled
+CP-55,LS-3,Regulator replacement and reconductor on LS-3,2027-08-31,approved
+CP-60,LS-1,Reclosers on LS-1,2027-09-01,approved

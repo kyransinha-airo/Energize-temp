@@ -1,0 +1,8 @@
+record_id,parcel_id,record_type,recorded_on,refers_to,file
+DEED-P18,P-18,deed,2011-06-14,PL-331,documents/land/DEED-P18.pdf
+PL-331,P-18,plat,2007-02-12,INS-5520;INS-4107,documents/land/PL-331.pdf
+INS-5520,P-18,easement,2006-08-22,,documents/land/INS-5520.pdf
+INS-4107,P-18,easement,2004-03-09,,documents/land/INS-4107.pdf
+REL-5520-A,P-18,release,2019-05-17,INS-5520,
+INS-3990,P-18A,easement,1998-06-03,,documents/land/INS-3990.pdf
+REL-3990-A,P-18A,release,2012-10-02,INS-3990,documents/land/REL-3990-A.pdf

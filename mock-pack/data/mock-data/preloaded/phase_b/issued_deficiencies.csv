@@ -1,0 +1,4 @@
+deficiency_id,application_id,letter_id,item,tariff_section,source_document
+D-1,A-1042,LTR-1042-01,Form capacity differs from equipment specification capacity,TS-3.2,EQ-1042
+D-2,A-1042,LTR-1042-01,Protection settings document not provided,TS-3.1,
+D-3,A-1042,LTR-1042-01,Site control does not cover Parcel P-18; pipeline easement INS-5520,TS-3.3;TS-6.1,SC-1042;INS-5520

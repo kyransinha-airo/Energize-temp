@@ -1,0 +1,8 @@
+Calder Valley Network Operator - Connection Tariff
+Section 6.1: Land rights on the proposed route
+
+Where the proposed route crosses a parcel outside the applicant's site control, the operator shall retrieve the deed, follow the plat the deed cites, and follow each recorded instrument shown on the plat, including any release of those instruments.
+
+Each recorded right is classified as conflicting, not conflicting or unresolved with respect to the proposed route. A right is unresolved where an instrument it references cannot be retrieved. An approval letter shall not be drafted while any right is conflicting or unresolved, unless the interconnection engineer overrides with a recorded reason.
+
+FICTIONAL - DEMO DATA ONLY

@@ -1,0 +1,2 @@
+queue_id,application_id,line_section_id,capacity_mw,queue_position,entered_queue_at,status
+Q-1003,A-1003,LS-3,0.8,15,2026-10-14T09:00:00-06:00,withdrawn

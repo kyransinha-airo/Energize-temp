@@ -1,0 +1,8 @@
+Calder Valley Network Operator - Connection Tariff
+Section 3.2: Consistency of stated values
+
+A value stated on the application form and the same value stated in a supporting document agree if they differ by no more than 0.05 MW (capacity values) or if the text values are identical (model identifiers).
+
+A difference exactly at the tolerance agrees. A difference above the tolerance is a mismatch and is a deficiency. A value that a supporting document is required to state but does not is recorded as not found and is a deficiency.
+
+FICTIONAL - DEMO DATA ONLY

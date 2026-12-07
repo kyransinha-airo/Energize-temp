@@ -1,0 +1,6 @@
+Calder Valley Network Operator - Connection Tariff
+Section 2.2: Capacity used for track and screens
+
+Capacity used for track assignment and technical screens is the larger of the form capacity and the verified equipment capacity until a mismatch under section 3.2 has been cured. Where the two are equal, either may be used.
+
+FICTIONAL - DEMO DATA ONLY

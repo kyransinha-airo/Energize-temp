@@ -1,0 +1,3 @@
+queue_id,application_id,line_section_id,capacity_mw,queue_position,entered_queue_at,status
+Q-1055,A-1055,LS-9,1.0,17,2026-11-20T09:00:00-06:00,active
+Q-1061,A-1061,LS-9,4.9,19,2026-12-15T11:15:00-06:00,active

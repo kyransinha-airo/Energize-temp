@@ -1,0 +1,8 @@
+Calder Valley Network Operator - Connection Tariff
+Section 5.1: Review period and clock
+
+The review period is ten (10) business days. The review clock starts on the date the application is received, and that date is business day 1. The clock pauses on the issue date of a deficiency letter, and the issue date is the first paused day.
+
+The clock restarts on the date a resubmission cures every deficiency. A partly cured deficiency counts as not cured for clock purposes.
+
+FICTIONAL - DEMO DATA ONLY

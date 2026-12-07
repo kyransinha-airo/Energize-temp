@@ -1,0 +1,9 @@
+application_id,segment_id,parcel_id,from_station,to_station,offset_from_north_boundary_ft
+A-1042,R-16a,P-16,0+00,2+10,88
+A-1042,R-17a,P-17,0+00,3+40,95
+A-1042,R-18a,P-18,0+00,1+50,62
+A-1042,R-18b,P-18,1+50,3+00,15
+A-1042,R-18c,P-18,3+00,3+90,15
+A-1042,R-18d,P-18,3+90,6+80,70
+A-1042,R-19a,P-19,0+00,2+75,101
+A-1042,R-20a,P-20,0+00,0+00,140

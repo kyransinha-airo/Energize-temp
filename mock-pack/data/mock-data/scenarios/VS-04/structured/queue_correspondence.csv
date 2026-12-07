@@ -1,0 +1,2 @@
+correspondence_id,queue_id,document_date,direction,subject,file
+CORR-1003-C,Q-1003,2026-12-23,sent,Confirmation of withdrawal,scenarios/VS-04/documents/queue/CORR-1003-C.pdf

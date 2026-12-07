@@ -1,0 +1,5 @@
+study_id,line_section_id,report_date,title,hosting_capacity_mw,assumed_upgrade_id,file
+S-02,LS-1,2025-05-12,Line section LS-1 hosting capacity study,4.0,,documents/studies/S-02.pdf
+S-05,LS-3,2024-10-09,Line section LS-3 hosting capacity study (earlier),2.4,,documents/studies/S-05.pdf
+S-07,LS-3,2026-06-18,Line section LS-3 hosting capacity study,6.0,CP-55,documents/studies/S-07.pdf
+S-09,LS-4,2026-03-30,Line section LS-4 hosting capacity study,9.5,,documents/studies/S-09.pdf

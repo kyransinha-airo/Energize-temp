@@ -1,0 +1,4 @@
+record_id,parcel_id,record_type,recorded_on,refers_to,file
+DEED-P21,P-21,deed,2015-04-04,PL-410,scenarios/VS-06/documents/land/DEED-P21.pdf
+PL-410,P-21,plat,2015-03-20,INS-6001,scenarios/VS-06/documents/land/PL-410.pdf
+INS-6001,P-21,easement,2015-03-18,,scenarios/VS-06/documents/land/INS-6001.pdf

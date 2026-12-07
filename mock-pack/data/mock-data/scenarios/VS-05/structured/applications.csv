@@ -1,0 +1,3 @@
+application_id,applicant_name,line_section_id,form_capacity_mw,technology,storage_mw,received_at,requested_in_service_date,status,letter_issued_on
+A-1055,Tolland Biogas Ltd,LS-9,1.0,biogas,0.0,2026-11-20T09:00:00-06:00,2027-03-31,deemed_complete,
+A-1061,Marsh Lane Energy Ltd,LS-9,4.9,solar,0.0,2026-12-15T11:15:00-06:00,2027-06-30,received,

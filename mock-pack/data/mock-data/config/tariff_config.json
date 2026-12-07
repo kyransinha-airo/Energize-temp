@@ -1,0 +1,123 @@
+{
+  "operator": "Calder Valley Network Operator",
+  "parameters": {
+    "FAST_TRACK_LIMIT_MW": 5.0,
+    "VALUE_TOLERANCE_MW": 0.05,
+    "PENETRATION_FACTOR": 0.15,
+    "SHORT_CIRCUIT_FACTOR": 0.1,
+    "TRANSFORMER_FACTOR": 0.6,
+    "REVIEW_PERIOD_BD": 10,
+    "CURE_WINDOW_BD": 15,
+    "AMBER_DAYS": 3,
+    "RED_DAYS": 1
+  },
+  "tracks": [
+    {
+      "track_id": "fast_track",
+      "max_capacity_mw": 5.0,
+      "required_documents": [
+        "application_form",
+        "equipment_specification",
+        "single_line_diagram",
+        "protection_settings",
+        "site_control",
+        "fee_receipt"
+      ],
+      "screens": [
+        "penetration",
+        "short_circuit",
+        "transformer"
+      ],
+      "tariff_sections": [
+        "TS-2.1",
+        "TS-3.1"
+      ]
+    },
+    {
+      "track_id": "standard_track",
+      "max_capacity_mw": 20.0,
+      "required_documents": [
+        "application_form",
+        "equipment_specification",
+        "single_line_diagram",
+        "protection_settings",
+        "site_control",
+        "fee_receipt"
+      ],
+      "screens": [
+        "penetration",
+        "short_circuit",
+        "transformer"
+      ],
+      "tariff_sections": [
+        "TS-2.1",
+        "TS-3.1"
+      ]
+    }
+  ],
+  "document_types": {
+    "application_form": {
+      "file_pattern": "application_form.json"
+    },
+    "equipment_specification": {
+      "file_prefix": "EQ-",
+      "extract": [
+        "inverter_model",
+        "inverter_count",
+        "inverter_rating_mw",
+        "total_ac_capacity_mw",
+        "storage_power_mw",
+        "fault_current_contribution_ka"
+      ]
+    },
+    "single_line_diagram": {
+      "file_prefix": "SLD-",
+      "extract": [
+        "relay_model",
+        "inverter_model",
+        "point_of_connection_voltage_kv"
+      ]
+    },
+    "protection_settings": {
+      "file_prefix": "PS-",
+      "extract": [
+        "relay_model",
+        "settings_revision"
+      ]
+    },
+    "site_control": {
+      "file_prefix": "SC-",
+      "extract": [
+        "parcels_covered",
+        "lease_term_end"
+      ]
+    },
+    "fee_receipt": {
+      "file_prefix": "FEE-",
+      "extract": [
+        "application_id"
+      ]
+    }
+  },
+  "comparisons": [
+    {
+      "form_field": "capacity_mw",
+      "document_type": "equipment_specification",
+      "document_field": "total_ac_capacity_mw",
+      "tolerance_mw": 0.05,
+      "tariff_section": "TS-3.2"
+    },
+    {
+      "form_field": "protection_relay_model",
+      "document_type": "single_line_diagram",
+      "document_field": "relay_model",
+      "tariff_section": "TS-3.2"
+    },
+    {
+      "form_field": "protection_relay_model",
+      "document_type": "protection_settings",
+      "document_field": "relay_model",
+      "tariff_section": "TS-3.2"
+    }
+  ]
+}

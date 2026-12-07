@@ -1,0 +1,1044 @@
+# Source of truth for the UC10 Energize mock pack. Edit here, then rebuild:
+#   python -I scripts/build_docs.py data/source/facts.yaml data/mock-data
+# Everything is FICTIONAL. Structured CSV/JSON under mock-data/ are authored files (see README).
+
+pack: uc10-energize
+demo:
+  date: '2026-12-21'
+  timezone: -06:00
+  currency: cost units
+  phase_b_date: '2027-01-08'
+orgs:
+  operator:
+    name: Calder Valley Network Operator
+    address: 1200 Station Road, Calder Falls, ST 00000
+    phone: (555) 010-1200
+  planning:
+    name: Calder Valley Network Operator - Network Planning
+    address: 1200 Station Road, Calder Falls, ST 00000
+    phone: (555) 010-1260
+  applicant:
+    name: Larkfield Solar Partners LLC
+    address: 48 Millbrook Lane, Harlan Crossing, ST 00000
+    phone: (555) 010-4800
+  lessor:
+    name: Ashgrove Farms Ltd
+    address: Route 9, Ashgrove, ST 00000
+    phone: (555) 010-9090
+  pipeline:
+    name: Corvane Midstream Pipeline Co.
+    address: 300 Terminal Drive, Corvane, ST 00000
+    phone: (555) 010-3000
+  records:
+    name: Calder County Land Records Office
+    address: 1 Courthouse Square, Calder Falls, ST 00000
+    phone: (555) 010-0100
+  oem:
+    name: Voltaris Power Systems
+    address: 77 Foundry Road, Voltaris Park, ST 00000
+    phone: (555) 010-7700
+  designer:
+    name: Hartwell Electrical Design
+    address: 9 Archer Street, Harlan Crossing, ST 00000
+    phone: (555) 010-9900
+  app2:
+    name: Quarry Hill Solar LLC
+    address: 5 Quarry Hill Road, Brannock, ST 00000
+    phone: (555) 010-6010
+  app3:
+    name: Marsh Lane Energy Ltd
+    address: 22 Marsh Lane, Tolland Ford, ST 00000
+    phone: (555) 010-6100
+  app4:
+    name: Cinder Brook Solar LLC
+    address: 14 Cinder Brook Way, Wexley, ST 00000
+    phone: (555) 010-7700
+  gather:
+    name: Tamarack Gas Gathering Co.
+    address: 88 Pad Road, Tamarack, ST 00000
+    phone: (555) 010-8800
+people:
+  engineer: Dana Whitfield (Interconnection Engineer)
+  applicant_contact: Tomas Reyes (Development Manager)
+  land_agent: Marguerite Okafor (Land Agent, Corvane Midstream Pipeline Co.)
+  landowner: Edwin Ashgrove (Director, Ashgrove Farms Ltd)
+entities:
+  applications:
+    A-1042:
+      form_capacity_mw: 4.8
+      verified_capacity_mw: 5.0
+      line_section: LS-3
+      requested_in_service: '2027-06-30'
+  parameters:
+    FAST_TRACK_LIMIT_MW: 5.0
+    PENETRATION_FACTOR: 0.15
+    REVIEW_PERIOD_BD: 10
+    CURE_WINDOW_BD: 15
+  scenario_map:
+    VS-01: all-pass
+    VS-04: withdrawal
+    VS-05: no-study
+    VS-06: no-conflict
+    VS-08: new-deficiency
+    h1_ridgeline: held-out
+documents:
+- id: TS-2.1
+  folder: documents/tariff
+  format: txt
+  title: Tariff section 2.1
+  file: TS-2.1.txt
+  body: |
+    Calder Valley Network Operator - Connection Tariff
+    Section 2.1: Review tracks
+
+    The operator assigns each application to exactly one review track using the larger of the capacity stated on the application form and the capacity verified from the equipment specification.
+
+    Fast track: applications with capacity of 5.0 MW or less. Capacity exactly at the limit is eligible.
+    Standard track: applications above 5.0 MW and up to 20.0 MW.
+    Applications above 20.0 MW, or that match no track, are referred to the interconnection engineer.
+- id: TS-2.2
+  folder: documents/tariff
+  format: txt
+  title: Tariff section 2.2
+  file: TS-2.2.txt
+  body: |
+    Calder Valley Network Operator - Connection Tariff
+    Section 2.2: Capacity used for track and screens
+
+    Capacity used for track assignment and technical screens is the larger of the form capacity and the verified equipment capacity until a mismatch under section 3.2 has been cured. Where the two are equal, either may be used.
+- id: TS-3.1
+  folder: documents/tariff
+  format: txt
+  title: Tariff section 3.1
+  file: TS-3.1.txt
+  body: |
+    Calder Valley Network Operator - Connection Tariff
+    Section 3.1: Required documents - fast track
+
+    An application on the fast track shall include the following six (6) documents:
+    1. Application form
+    2. Equipment specification sheets
+    3. Single-line diagram with notes
+    4. Protection settings document
+    5. Site-control document
+    6. Application fee receipt
+
+    The operator marks each document present or missing. A missing document is a deficiency.
+- id: TS-3.2
+  folder: documents/tariff
+  format: txt
+  title: Tariff section 3.2
+  file: TS-3.2.txt
+  body: |
+    Calder Valley Network Operator - Connection Tariff
+    Section 3.2: Consistency of stated values
+
+    A value stated on the application form and the same value stated in a supporting document agree if they differ by no more than 0.05 MW (capacity values) or if the text values are identical (model identifiers).
+
+    A difference exactly at the tolerance agrees. A difference above the tolerance is a mismatch and is a deficiency. A value that a supporting document is required to state but does not is recorded as not found and is a deficiency.
+- id: TS-3.3
+  folder: documents/tariff
+  format: txt
+  title: Tariff section 3.3
+  file: TS-3.3.txt
+  body: |
+    Calder Valley Network Operator - Connection Tariff
+    Section 3.3: Site control
+
+    Site control documents shall cover every parcel on the proposed route. A parcel touched only at a corner point counts as crossed.
+
+    Where site control does not cover a crossed parcel, the operator records a deficiency and retrieves the recorded instruments for that parcel under section 6.1.
+- id: TS-4.1
+  folder: documents/tariff
+  format: txt
+  title: Tariff section 4.1
+  file: TS-4.1.txt
+  body: |
+    Calder Valley Network Operator - Connection Tariff
+    Section 4.1: Penetration screen
+
+    The penetration screen passes if aggregate generation on the line section is at or below 0.15 times the peak load of the line section. Exactly at the limit passes.
+- id: TS-4.2
+  folder: documents/tariff
+  format: txt
+  title: Tariff section 4.2
+  file: TS-4.2.txt
+  body: |
+    Calder Valley Network Operator - Connection Tariff
+    Section 4.2: Short-circuit screen
+
+    The short-circuit screen passes if the fault current contribution of the project at the point of connection is at or below 0.10 times the available fault current of the line section. Exactly at the limit passes.
+- id: TS-4.3
+  folder: documents/tariff
+  format: txt
+  title: Tariff section 4.3
+  file: TS-4.3.txt
+  body: |
+    Calder Valley Network Operator - Connection Tariff
+    Section 4.3: Transformer screen
+
+    The transformer screen passes if aggregate generation on the line section is at or below 0.60 times the rating of the substation transformer serving the feeder. Exactly at the limit passes.
+- id: TS-4.4
+  folder: documents/tariff
+  format: txt
+  title: Tariff section 4.4
+  file: TS-4.4.txt
+  body: |
+    Calder Valley Network Operator - Connection Tariff
+    Section 4.4: Aggregate generation
+
+    Aggregate generation on a line section is the sum of existing generation, every queue-ahead project with active status, and the project under review. A project marked suspended counts as active until the connection queue records its withdrawal. Projects behind the applicant in the queue, withdrawn projects and completed projects (already in the existing generation register) are not counted again.
+- id: TS-5.1
+  folder: documents/tariff
+  format: txt
+  title: Tariff section 5.1
+  file: TS-5.1.txt
+  body: |
+    Calder Valley Network Operator - Connection Tariff
+    Section 5.1: Review period and clock
+
+    The review period is ten (10) business days. The review clock starts on the date the application is received, and that date is business day 1. The clock pauses on the issue date of a deficiency letter, and the issue date is the first paused day.
+
+    The clock restarts on the date a resubmission cures every deficiency. A partly cured deficiency counts as not cured for clock purposes.
+- id: TS-5.2
+  folder: documents/tariff
+  format: txt
+  title: Tariff section 5.2
+  file: TS-5.2.txt
+  body: |
+    Calder Valley Network Operator - Connection Tariff
+    Section 5.2: Cure window
+
+    The applicant shall cure all deficiencies within fifteen (15) business days from the issue of the deficiency letter. The first business day after the issue date is day 1 of the window. A response on the last day of the window is in time.
+
+    A follow-up deficiency letter does not restart the cure window unless it raises a new deficiency. A new deficiency starts a fresh window for that item only.
+- id: TS-6.1
+  folder: documents/tariff
+  format: txt
+  title: Tariff section 6.1
+  file: TS-6.1.txt
+  body: |
+    Calder Valley Network Operator - Connection Tariff
+    Section 6.1: Land rights on the proposed route
+
+    Where the proposed route crosses a parcel outside the applicant's site control, the operator shall retrieve the deed, follow the plat the deed cites, and follow each recorded instrument shown on the plat, including any release of those instruments.
+
+    Each recorded right is classified as conflicting, not conflicting or unresolved with respect to the proposed route. A right is unresolved where an instrument it references cannot be retrieved. An approval letter shall not be drafted while any right is conflicting or unresolved, unless the interconnection engineer overrides with a recorded reason.
+- id: TS-6.2
+  folder: documents/tariff
+  format: txt
+  title: Tariff section 6.2
+  file: TS-6.2.txt
+  body: |
+    Calder Valley Network Operator - Connection Tariff
+    Section 6.2: Study path after a failed screen
+
+    After a failed aggregate screen the operator recommends supplemental review, an export-limited option or full study. An earlier study is applicable only if it covers the same line section and no queue-ahead change has occurred since its date. A queue change on the study date makes the study not applicable.
+
+    A planned upgrade counts toward a recommendation only if its in-service date is on or before the applicant's requested in-service date. Where no earlier study covers the line section, the operator recommends full study.
+- id: EQ-1042
+  folder: documents/applications/A-1042
+  format: pdf
+  title: Equipment specification - Larkfield Ridge Solar and Storage Project
+  org: oem
+  date: '2026-11-20'
+  file: EQ-1042.pdf
+  body: |
+    ## 1. Project summary
+    This specification accompanies application A-1042 for the Larkfield Ridge Solar and Storage Project. It describes the generating and storage equipment to be installed behind the point of connection on line section LS-3 of feeder F-12.
+
+    ## 2. Inverters
+    The plant comprises five (5) Voltaris VP-1000 inverters, each rated at 1.0 MW AC, giving a total AC capacity of 5.0 MW. The inverters are connected to a 12.47 kV collector through a 6.0 MVA step-up transformer.
+
+    | Parameter | Value |
+    | --- | --- |
+    | Model | Voltaris VP-1000 |
+    | Nominal AC power per unit | 1.0 MW |
+    | AC voltage | 0.69 kV |
+    | Maximum AC current per unit | 837 A |
+    | Power factor range | 0.90 leading to 0.90 lagging |
+    | Peak efficiency | 98.6 percent |
+
+    ## 3. Storage
+    The battery system has a power rating of 2.0 MW and an energy capacity of 4.0 MWh. The battery is DC-coupled to the inverters. It has no separate AC connection, so total export at the point of connection is limited by the inverter rating.
+
+    [[PAGE BREAK]]
+    ## 4. Fault current
+    The maximum fault current contribution of the plant at the point of connection is 0.31 kA, calculated for a three-phase fault at 12.47 kV with the five inverters in service.
+
+    ## 5. Grid support functions
+    The inverters provide voltage ride-through, frequency ride-through and volt-var control as configured by the operator. Ramp-rate limiting is set to 10 percent of rated power per minute.
+
+    ## 6. Environmental ratings
+    Operating temperature range is minus 25 to plus 50 degrees Celsius. Enclosure rating is IP54. The units are suitable for outdoor installation on a concrete pad.
+
+    ## 7. Datasheet revision
+    Datasheet VP-1000 revision D, issued 20 November 2026 by the manufacturer. This specification has been prepared by the applicant's design consultant from that datasheet.
+- id: SLD-1042
+  folder: documents/applications/A-1042
+  format: pdf
+  title: Single-line diagram with notes - Larkfield Ridge
+  org: designer
+  date: '2026-12-02'
+  file: SLD-1042.pdf
+  body: |
+    ## Drawing notes (revision B, 2 December 2026)
+    - Point of connection: 12.47 kV, feeder F-12, line section LS-3.
+    - Feeder protection relay: Model R-60 at the point of connection.
+    - Inverters: 5 x Voltaris VP-1000, each 1.0 MW AC, 0.69 kV.
+    - Battery: 2.0 MW DC-coupled behind inverters; no separate AC feeder.
+    - Metering: revenue meter at the point of connection, class 0.2.
+    - The proposed line extension runs from the project substation to the point of connection and crosses the parcels listed in the route schedule.
+
+    | Element | Rating | Note |
+    | --- | --- | --- |
+    | Collector bus | 12.47 kV | Single bus, no tie |
+    | Step-up transformer | 6.0 MVA | 0.69 kV / 12.47 kV, Dyn11 |
+    | Line extension | 12.47 kV overhead | Route schedule in application |
+    | Point-of-connection breaker | 630 A | Operated by relay R-60 |
+
+    Drawn by Hartwell Electrical Design for Larkfield Solar Partners LLC. Revision B supersedes revision A.
+- id: SC-1042
+  folder: documents/applications/A-1042
+  format: pdf
+  title: Site lease agreement - Larkfield Ridge
+  org: lessor
+  date: '2026-09-15'
+  file: SC-1042.pdf
+  body: |
+    ## 1. Parties
+    This Lease is made on 15 September 2026 between Ashgrove Farms Ltd (the Lessor) and Larkfield Solar Partners LLC (the Lessee).
+
+    ## 2. Premises
+    The Lessor leases to the Lessee the land comprising Parcels P-16, P-17, P-18A, P-19 and P-20 as described in Schedule A, for the construction and operation of a solar and storage project and its connection facilities.
+
+    ## 3. Term
+    The term is thirty-five (35) years from the commencement date of 15 September 2026 and ends on 14 September 2061. The Lessee may extend by one further period of ten years on written notice.
+
+    ## 4. Use
+    The Lessee may construct inverter pads, collector circuits, a project substation and an overhead line extension on the Premises. The Lessee shall not interfere with the Lessor's agricultural use of land outside the fenced areas.
+
+    ## 5. Rights of way
+    The Lessor grants the Lessee a right of way over the access tracks shown in Schedule A. The Lease does not grant any right over land not described in Schedule A.
+
+    [[PAGE BREAK]]
+    ## 6. Rent
+    Rent is payable annually in advance as set out in Schedule B. Rent is not stated in this extract.
+
+    ## Schedule A - Parcels
+    | Parcel | Owner | Use under Lease |
+    | --- | --- | --- |
+    | P-16 | Ashgrove Farms Ltd | Array and collector |
+    | P-17 | Ashgrove Farms Ltd | Project substation |
+    | P-18A | Ashgrove Farms Ltd | Laydown area |
+    | P-19 | Ashgrove Farms Ltd | Line extension |
+    | P-20 | Ashgrove Farms Ltd | Line extension (corner of parcel) |
+
+    Signed for the Lessor: Edwin Ashgrove. Signed for the Lessee: Tomas Reyes.
+- id: FEE-1042
+  folder: documents/applications/A-1042
+  format: pdf
+  title: Application fee receipt - A-1042
+  org: operator
+  date: '2026-12-11'
+  file: FEE-1042.pdf
+  body: |
+    Receipt for the connection application fee for application A-1042 (Larkfield Ridge Solar and Storage Project). Amount received: 2,500.00 cost units. Received 11 December 2026.
+- id: DEED-P18
+  folder: documents/land
+  format: pdf
+  title: Warranty deed - Parcel P-18
+  org: records
+  date: '2011-06-14'
+  file: DEED-P18.pdf
+  body: |
+    ## Warranty deed
+    Recorded 14 June 2011, Deed Book 884, Page 210.
+
+    Edwin Ashgrove, Director, for Ashgrove Farms Ltd (the Grantor), for good consideration, conveys to Ashgrove Farms Ltd, successor entity, the land known as Parcel P-18, containing 41.6 acres, being Lot 18 as shown on the plat recorded as PL-331 in Plat Book 12, Page 40, together with all rights appurtenant.
+
+    The conveyance is made subject to all easements and restrictions of record shown on that plat.
+
+    ## Acknowledgement
+    Acknowledged before the Recorder of Calder County on 14 June 2011.
+- id: PL-331
+  folder: documents/land
+  format: pdf
+  title: Plat - Ashgrove re-plat, Lots 18 and 18A
+  org: records
+  date: '2007-02-12'
+  file: PL-331.pdf
+  body: |
+    ## Plat PL-331
+    Recorded 12 February 2007, Plat Book 12, Page 40. Re-plat of the Ashgrove tract into Lot 18 (Parcel P-18) and Lot 18A (Parcel P-18A).
+
+    ## Recorded easements shown on this plat
+    | Reference | Description | Location |
+    | --- | --- | --- |
+    | INS-5520 | Pipeline easement strip, 30 ft wide | Along the northern boundary of Lot 18, Station 0+00 to Station 6+80 |
+    | INS-4107 | Drainage easement, 10 ft wide | Along the eastern boundary of Lot 18 |
+
+    ## Notes
+    Easements are shown as recorded. This plat does not create, vary or release any right. Parcel P-18A lies south of Lot 18 and is not crossed by either strip.
+- id: INS-5520
+  folder: documents/land
+  format: pdf
+  title: Pipeline easement - Corvane Midstream Pipeline Co.
+  org: records
+  date: '2006-08-22'
+  file: INS-5520.pdf
+  body: |
+    ## Grant of pipeline easement
+    Recorded 22 August 2006, Instrument INS-5520.
+
+    Ashgrove Farms Ltd (the Grantor) grants to Corvane Midstream Pipeline Co. (the Grantee) a perpetual easement to construct, operate and maintain a pipeline within a strip of land thirty (30) feet wide, lying within thirty (30) feet of the northern boundary of the Grantor's land later platted as Lot 18, Station 0+00 to Station 6+80 (the Easement Strip).
+
+    ## Restrictions
+    No structure, building or overhead line shall be placed within the Easement Strip without the written consent of the Grantee.
+
+    ## Partial release
+    The Grantee has agreed to release the portion of the Easement Strip lying east of Station 3+00 (the East Section) once valve site VS-2 has been relocated. Any such release shall be made by a recorded partial release.
+
+    [[PAGE BREAK]]
+    ## Execution
+    Signed for the Grantor: Edwin Ashgrove. Signed for the Grantee: a Vice President of Corvane Midstream Pipeline Co. Acknowledged and recorded in Calder County.
+- id: INS-4107
+  folder: documents/land
+  format: pdf
+  title: Drainage easement - Lot 18 eastern boundary
+  org: records
+  date: '2004-03-09'
+  file: INS-4107.pdf
+  body: |
+    ## Grant of drainage easement
+    Recorded 9 March 2004, Instrument INS-4107.
+
+    The Grantor grants to the Calder Valley Drainage District a perpetual easement ten (10) feet wide along the eastern boundary of the land later platted as Lot 18, for surface drainage.
+
+    ## Crossings
+    Utility lines may cross the easement area at right angles provided that drainage flow is not obstructed.
+- id: INS-3990
+  folder: documents/land
+  format: pdf
+  title: Road easement - Parcel P-18A
+  org: records
+  date: '1998-06-03'
+  file: INS-3990.pdf
+  body: |
+    ## Grant of road easement
+    Recorded 3 June 1998, Instrument INS-3990.
+
+    The owner of the land now known as Parcel P-18A grants a road easement twenty (20) feet wide along the southern boundary of that parcel for access to adjoining land.
+- id: REL-3990-A
+  folder: documents/land
+  format: pdf
+  title: Release of road easement INS-3990
+  org: records
+  date: '2012-10-02'
+  file: REL-3990-A.pdf
+  body: |
+    ## Release
+    Recorded 2 October 2012, Instrument REL-3990-A.
+
+    The holder of the road easement granted by Instrument INS-3990 over Parcel P-18A releases that easement in full. This release concerns Instrument INS-3990 only.
+- id: S-07
+  folder: documents/studies
+  format: pdf
+  title: Line section LS-3 hosting capacity study
+  org: planning
+  date: '2026-06-18'
+  file: S-07.pdf
+  body: |
+    ## 1. Scope
+    This study assesses the generation hosting capacity of line section LS-3 of feeder F-12. It supersedes study S-05 for line section LS-3.
+
+    ## 2. Queue basis
+    This study reflects the connection queue as at 18 June 2026. Existing generation on LS-3 is 1.2 MW. No queue-ahead projects with active status were recorded on LS-3 at that date.
+
+    ## 3. Method
+    Steady-state voltage rise, thermal loading and reverse power flow were assessed for generation added at the end of LS-3 under minimum load conditions. Peak load on LS-3 was taken as 22.0 MW.
+
+    ## 4. Results
+    | Case | Hosting capacity (MW) |
+    | --- | --- |
+    | Existing network | 3.1 |
+    | After regulator upgrade CP-55 in service | 6.0 |
+
+    The hosting capacity of line section LS-3 is 6.0 MW after regulator upgrade CP-55 is in service. The existing network supports 3.1 MW.
+
+    [[PAGE BREAK]]
+    ## 5. Dependencies
+    The 6.0 MW figure depends on upgrade CP-55 being in service. CP-55 is an approved upgrade with a planned in-service date recorded in the planned upgrade register.
+
+    ## 6. Limitations
+    The study does not consider projects entering the queue after 18 June 2026. Any change in the queue ahead of an applicant must be reviewed against this report before it is relied on.
+
+    Prepared by Network Planning. Report date 18 June 2026.
+- id: S-05
+  folder: documents/studies
+  format: pdf
+  title: Line section LS-3 hosting capacity study (earlier)
+  org: planning
+  date: '2024-10-09'
+  file: S-05.pdf
+  body: |
+    ## 1. Scope
+    This study assesses the generation hosting capacity of line section LS-3 of feeder F-12 before any regulator upgrade has been planned.
+
+    ## 2. Results
+    The hosting capacity of line section LS-3 is 2.4 MW with the existing network. Upgrade CP-55 had not been proposed when this study was prepared.
+
+    ## 3. Queue basis
+    This study reflects the connection queue as at 9 October 2024.
+
+    Prepared by Network Planning. Report date 9 October 2024.
+- id: S-09
+  folder: documents/studies
+  format: pdf
+  title: Line section LS-4 hosting capacity study
+  org: planning
+  date: '2026-03-30'
+  file: S-09.pdf
+  body: |
+    ## 1. Scope
+    This study assesses the generation hosting capacity of line section LS-4 of feeder F-12. Line section LS-3 was out of scope.
+
+    ## 2. Results
+    The hosting capacity of line section LS-4 is 9.5 MW with the existing network.
+
+    ## 3. Other sections
+    Workshop minutes from the planning session of 11 March 2026 quote an indicative figure of 9.5 MW for the adjoining section LS-3 under the pre-upgrade topology. That figure was not assessed in this study and has not been verified.
+
+    Prepared by Network Planning. Report date 30 March 2026.
+- id: S-02
+  folder: documents/studies
+  format: pdf
+  title: Line section LS-1 hosting capacity study
+  org: planning
+  date: '2025-05-12'
+  file: S-02.pdf
+  body: |
+    ## 1. Scope
+    This study assesses the generation hosting capacity of line section LS-1 of feeder F-10.
+
+    ## 2. Results
+    The hosting capacity of line section LS-1 is 4.0 MW with the existing network.
+
+    Prepared by Network Planning. Report date 12 May 2025.
+- id: CORR-1003-A
+  folder: documents/queue
+  format: pdf
+  title: Request to suspend review - Q-1003
+  org: applicant
+  date: '2026-11-02'
+  file: CORR-1003-A.pdf
+  body: |
+    To: Calder Valley Network Operator, Connection Queue
+    Re: Queue position Q-1003, line section LS-3
+
+    We request that review of queue position Q-1003 be suspended while we renegotiate our land lease. We expect to confirm our intentions within ninety days.
+
+    Dated 2 November 2026.
+- id: CORR-1003-B
+  folder: documents/queue
+  format: pdf
+  title: Request to withdraw - Q-1003
+  org: applicant
+  date: '2026-11-12'
+  file: CORR-1003-B.pdf
+  body: |
+    To: Calder Valley Network Operator, Connection Queue
+    Re: Queue position Q-1003, line section LS-3
+
+    Following the failure to secure a revised lease, we request that Q-1003 be withdrawn from the connection queue. Please confirm when the withdrawal has been processed.
+
+    Dated 12 November 2026.
+- id: CORR-0988-A
+  folder: documents/queue
+  format: pdf
+  title: Acknowledgement of application - Q-0988
+  org: operator
+  date: '2026-10-06'
+  file: CORR-0988-A.pdf
+  body: |
+    Re: Queue position Q-0988, line section LS-3, 1.5 MW
+
+    The operator acknowledges receipt of application A-0988 and confirms queue entry on 30 September 2026. The application is active.
+
+    Dated 6 October 2026.
+- id: CORR-0871-A
+  folder: documents/queue
+  format: pdf
+  title: Request to withdraw - Q-0871
+  org: applicant
+  date: '2026-02-27'
+  file: CORR-0871-A.pdf
+  body: |
+    Re: Queue position Q-0871, line section LS-3
+
+    We request that queue position Q-0871 be withdrawn. Dated 27 February 2026. The operator recorded the withdrawal on 5 March 2026.
+- id: LTR-1042-01
+  folder: preloaded/phase_b
+  format: pdf
+  title: Deficiency letter - application A-1042
+  org: operator
+  date: '2026-12-21'
+  file: LTR-1042-01.pdf
+  body: |
+    Application A-1042, Larkfield Ridge Solar and Storage Project. Issued 21 December 2026.
+
+    Dear Mr Reyes,
+
+    Your application has been reviewed for completeness against the connection tariff. The following deficiencies must be resolved before the application can be deemed complete.
+
+    | Item | Deficiency | Tariff section | Document |
+    | --- | --- | --- | --- |
+    | 1 | The capacity on the application form (4.8 MW) differs from the total AC capacity in the equipment specification (5.0 MW) by more than the 0.05 MW tolerance | TS-3.2 | EQ-1042 |
+    | 2 | The protection settings document has not been provided | TS-3.1 | Application package |
+    | 3 | Site control does not cover Parcel P-18 on the proposed route, which is crossed by pipeline easement INS-5520. An easement application and the written consent of the easement holder are required | TS-3.3, TS-6.1 | SC-1042, INS-5520 |
+
+    Your response is due on or before 2027-01-13. The review clock is paused from 2026-12-21.
+
+    Dana Whitfield, Interconnection Engineer.
+- id: RESP-1042-01
+  folder: upload-batches/main/batch-1
+  format: pdf
+  title: Response to deficiency letter - A-1042
+  org: applicant
+  date: '2027-01-08'
+  file: RESP-1042-01.pdf
+  body: |
+    Application A-1042 - response dated 8 January 2027.
+
+    Dear Ms Whitfield,
+
+    Please find our response to your letter of 21 December 2026.
+
+    Item 1: the revised application form states 5.0 MW, matching the equipment specification.
+    Item 2: the protection settings document is enclosed (PS-1042-R1).
+    Item 3: the consent letter from Corvane Midstream Pipeline Co. is enclosed (CNS-1042-01).
+
+    Tomas Reyes, Development Manager, Larkfield Solar Partners LLC.
+- id: PS-1042-R1
+  folder: upload-batches/main/batch-1
+  format: pdf
+  title: Protection settings - Larkfield Ridge
+  org: designer
+  date: '2027-01-06'
+  file: PS-1042-R1.pdf
+  body: |
+    ## Relay settings
+    Feeder protection relay: Model R-40. Settings revision A.
+
+    | Function | Setting |
+    | --- | --- |
+    | Phase overcurrent pickup | 1.2 x rated |
+    | Reverse power trip | 5 percent |
+    | Anti-islanding | Enabled |
+
+    Prepared by Hartwell Electrical Design, 6 January 2027.
+- id: CNS-1042-01
+  folder: upload-batches/main/batch-1
+  format: pdf
+  title: Consent letter - pipeline easement INS-5520
+  org: pipeline
+  date: '2027-01-07'
+  file: CNS-1042-01.pdf
+  body: |
+    Corvane Midstream Pipeline Co. consents, subject to the conditions below, to the placement of an overhead line within the Easement Strip granted by Instrument INS-5520, between Station 1+50 and Station 3+90 of Parcel P-18, for the Larkfield Ridge project.
+
+    Conditions: minimum clearance of fifteen (15) feet from the pipeline centreline; no structure within the strip other than poles at the locations agreed in writing.
+
+    Signature of authorised signatory: (not signed)
+- id: EQ-1060
+  folder: scenarios/VS-01/documents/applications/A-1060
+  format: pdf
+  title: Equipment specification - Quarry Hill Solar Project
+  org: oem
+  date: '2026-12-08'
+  file: EQ-1060.pdf
+  body: |
+    ## 1. Project summary
+    This specification accompanies application A-1060 for the Quarry Hill Solar Project on line section LS-6 of feeder F-14.
+
+    ## 2. Inverters
+    The plant comprises four (4) Voltaris VP-850 inverters, each rated at 0.85 MW AC, giving a total AC capacity of 3.4 MW.
+
+    ## 3. Fault current
+    The maximum fault current contribution of the plant at the point of connection is 0.20 kA, calculated for a three-phase fault at 12.47 kV.
+- id: SLD-1060
+  folder: scenarios/VS-01/documents/applications/A-1060
+  format: pdf
+  title: Single-line diagram notes - Quarry Hill Solar Project
+  org: designer
+  date: '2026-12-08'
+  file: SLD-1060.pdf
+  body: |
+    ## Notes
+    - Point of connection: 12.47 kV, feeder F-14, line section LS-6.
+    - Feeder protection relay: Model R-60 at the point of connection.
+    - Inverters: 4 x Voltaris VP-850.
+
+    | Element | Rating | Note |
+    | --- | --- | --- |
+    | Collector bus | 12.47 kV | Single bus |
+    | Step-up transformer | 3.4 MVA | 0.69 kV / 12.47 kV |
+- id: PS-1060
+  folder: scenarios/VS-01/documents/applications/A-1060
+  format: pdf
+  title: Protection settings - Quarry Hill Solar Project
+  org: designer
+  date: '2026-12-08'
+  file: PS-1060.pdf
+  body: |
+    ## Relay settings
+    Feeder protection relay: Model R-60. Settings revision A.
+
+    | Function | Setting |
+    | --- | --- |
+    | Phase overcurrent pickup | 1.2 x rated |
+    | Reverse power trip | 5 percent |
+- id: SC-1060
+  folder: scenarios/VS-01/documents/applications/A-1060
+  format: pdf
+  title: Site lease - Quarry Hill Solar Project
+  org: lessor
+  date: '2026-12-08'
+  file: SC-1060.pdf
+  body: |
+    ## 1. Premises
+    The Lessor leases to the Lessee the land comprising Parcels P-51 and P-52 as described in Schedule A, for the Quarry Hill Solar Project. The Lease does not grant any right over land not listed.
+
+    ## 2. Term
+    The term is thirty-five (35) years from the commencement date.
+- id: FEE-1060
+  folder: scenarios/VS-01/documents/applications/A-1060
+  format: pdf
+  title: Application fee receipt - A-1060
+  org: operator
+  date: '2026-12-08'
+  file: FEE-1060.pdf
+  body: |
+    Receipt for the connection application fee for application A-1060. Amount received: 2,500.00 cost units.
+- id: EQ-1061
+  folder: scenarios/VS-05/documents/applications/A-1061
+  format: pdf
+  title: Equipment specification - Marsh Lane Solar Project
+  org: oem
+  date: '2026-12-08'
+  file: EQ-1061.pdf
+  body: |
+    ## 1. Project summary
+    This specification accompanies application A-1061 for the Marsh Lane Solar Project on line section LS-9 of feeder F-16.
+
+    ## 2. Inverters
+    The plant comprises seven (7) Voltaris VP-700 inverters, each rated at 0.70 MW AC, giving a total AC capacity of 4.9 MW.
+
+    ## 3. Fault current
+    The maximum fault current contribution of the plant at the point of connection is 0.34 kA, calculated for a three-phase fault at 12.47 kV.
+- id: SLD-1061
+  folder: scenarios/VS-05/documents/applications/A-1061
+  format: pdf
+  title: Single-line diagram notes - Marsh Lane Solar Project
+  org: designer
+  date: '2026-12-08'
+  file: SLD-1061.pdf
+  body: |
+    ## Notes
+    - Point of connection: 12.47 kV, feeder F-16, line section LS-9.
+    - Feeder protection relay: Model R-45 at the point of connection.
+    - Inverters: 7 x Voltaris VP-700.
+
+    | Element | Rating | Note |
+    | --- | --- | --- |
+    | Collector bus | 12.47 kV | Single bus |
+    | Step-up transformer | 4.9 MVA | 0.69 kV / 12.47 kV |
+- id: PS-1061
+  folder: scenarios/VS-05/documents/applications/A-1061
+  format: pdf
+  title: Protection settings - Marsh Lane Solar Project
+  org: designer
+  date: '2026-12-08'
+  file: PS-1061.pdf
+  body: |
+    ## Relay settings
+    Feeder protection relay: Model R-45. Settings revision A.
+
+    | Function | Setting |
+    | --- | --- |
+    | Phase overcurrent pickup | 1.2 x rated |
+    | Reverse power trip | 5 percent |
+- id: SC-1061
+  folder: scenarios/VS-05/documents/applications/A-1061
+  format: pdf
+  title: Site lease - Marsh Lane Solar Project
+  org: lessor
+  date: '2026-12-08'
+  file: SC-1061.pdf
+  body: |
+    ## 1. Premises
+    The Lessor leases to the Lessee the land comprising Parcels P-61 and P-62 as described in Schedule A, for the Marsh Lane Solar Project. The Lease does not grant any right over land not listed.
+
+    ## 2. Term
+    The term is thirty-five (35) years from the commencement date.
+- id: FEE-1061
+  folder: scenarios/VS-05/documents/applications/A-1061
+  format: pdf
+  title: Application fee receipt - A-1061
+  org: operator
+  date: '2026-12-08'
+  file: FEE-1061.pdf
+  body: |
+    Receipt for the connection application fee for application A-1061. Amount received: 2,500.00 cost units.
+- id: DEED-P21
+  folder: scenarios/VS-06/documents/land
+  format: pdf
+  title: Warranty deed - Parcel P-21
+  org: records
+  date: '2015-04-04'
+  file: DEED-P21.pdf
+  body: |
+    ## Warranty deed
+    Recorded 4 April 2015, Deed Book 931, Page 77.
+
+    Millbrook Trust conveys to Millbrook Trust, successor entity, the land known as Parcel P-21, containing 12.9 acres, being Lot 21 as shown on the plat recorded as PL-410 in Plat Book 14, Page 3, subject to easements of record shown on that plat.
+- id: PL-410
+  folder: scenarios/VS-06/documents/land
+  format: pdf
+  title: Plat - Millbrook subdivision, Lot 21
+  org: records
+  date: '2015-03-20'
+  file: PL-410.pdf
+  body: |
+    ## Plat PL-410
+    Recorded 20 March 2015, Plat Book 14, Page 3.
+
+    ## Recorded easements shown on this plat
+    | Reference | Description | Location |
+    | --- | --- | --- |
+    | INS-6001 | Drainage easement, 20 ft wide | Along the northern boundary of Lot 21 |
+
+    No other easement is shown on this plat for Lot 21.
+- id: INS-6001
+  folder: scenarios/VS-06/documents/land
+  format: pdf
+  title: Drainage easement - Lot 21 northern boundary
+  org: records
+  date: '2015-03-18'
+  file: INS-6001.pdf
+  body: |
+    ## Grant of drainage easement
+    Recorded 18 March 2015, Instrument INS-6001.
+
+    The owner grants a perpetual drainage easement twenty (20) feet wide along the northern boundary of Lot 21 for surface water. Utility lines may cross the easement area at right angles.
+- id: CORR-1003-C
+  folder: scenarios/VS-04/documents/queue
+  format: pdf
+  title: Confirmation of withdrawal - Q-1003
+  org: operator
+  date: '2026-12-23'
+  file: CORR-1003-C.pdf
+  body: |
+    Re: Queue position Q-1003, line section LS-3
+
+    The operator confirms that the withdrawal requested on 12 November 2026 has been processed. Queue position Q-1003 is withdrawn effective 23 December 2026.
+
+    Dated 23 December 2026.
+- id: RESP-1042-02
+  folder: upload-batches/VS-08/batch-1
+  format: pdf
+  title: Response to deficiency letter - A-1042
+  org: applicant
+  date: '2027-01-08'
+  file: RESP-1042-02.pdf
+  body: |
+    Application A-1042 - response dated 8 January 2027.
+
+    Dear Ms Whitfield,
+
+    Please find our response to your letter of 21 December 2026.
+
+    Item 1: the revised application form states 5.0 MW, matching the equipment specification.
+    Item 2: revised protection settings are enclosed (PS-1042-R2), and the diagram has been revised (SLD-1042-C).
+    Item 3: the signed consent letter from Corvane Midstream Pipeline Co. is enclosed (CNS-1042-02).
+
+    Tomas Reyes, Development Manager, Larkfield Solar Partners LLC.
+- id: PS-1042-R2
+  folder: upload-batches/VS-08/batch-1
+  format: pdf
+  title: Protection settings - Larkfield Ridge
+  org: designer
+  date: '2027-01-06'
+  file: PS-1042-R2.pdf
+  body: |
+    ## Relay settings
+    Feeder protection relay: Model R-60. Settings revision B.
+
+    | Function | Setting |
+    | --- | --- |
+    | Phase overcurrent pickup | 1.2 x rated |
+    | Reverse power trip | 5 percent |
+    | Anti-islanding | Enabled |
+- id: SLD-1042-C
+  folder: upload-batches/VS-08/batch-1
+  format: pdf
+  title: Single-line diagram with notes - Larkfield Ridge (revision C)
+  org: designer
+  date: '2027-01-05'
+  file: SLD-1042-C.pdf
+  body: |
+    ## Drawing notes (revision C, 5 January 2027)
+    - Point of connection: 12.47 kV, feeder F-12, line section LS-3.
+    - Feeder protection relay: Model R-60 at the point of connection.
+    - Inverters: 5 x Voltaris VP-1250 operated at 1.0 MW AC each.
+    - Battery: 2.0 MW DC-coupled behind inverters; no separate AC feeder.
+    Revision C supersedes revision B.
+- id: CNS-1042-02
+  folder: upload-batches/VS-08/batch-1
+  format: pdf
+  title: Consent letter - pipeline easement INS-5520
+  org: pipeline
+  date: '2027-01-07'
+  file: CNS-1042-02.pdf
+  body: |
+    Corvane Midstream Pipeline Co. consents, subject to the conditions below, to the placement of an overhead line within the Easement Strip granted by Instrument INS-5520, between Station 1+50 and Station 3+90 of Parcel P-18, for the Larkfield Ridge project.
+
+    Conditions: minimum clearance of fifteen (15) feet from the pipeline centreline; no structure within the strip other than poles at the locations agreed in writing.
+
+    Signature of authorised signatory: Marguerite Okafor, Land Agent, 7 January 2027.
+- id: EQ-2077
+  folder: holdout/h1_ridgeline/documents/applications/A-2077
+  format: pdf
+  title: Inverter and generator data sheet - Cinder Brook Solar
+  org: oem
+  date: '2027-01-12'
+  file: EQ-2077.pdf
+  body: |
+    ## Equipment schedule
+    | Item | Quantity | Rating | Note |
+    | --- | --- | --- | --- |
+    | Inverter, Voltaris VP-900 | 3 | 0.9 MW AC each | String inverters, outdoor |
+    | Step-up transformer | 1 | 3.2 MVA | 0.69 kV / 12.47 kV |
+
+    ## Totals
+    Combined inverter output (AC): 2.7 MW. The plant is solar only, with no storage.
+
+    ## Fault duty
+    Fault current contribution at the point of connection: 0.76 kA (three-phase, 12.47 kV).
+- id: SLD-2077
+  folder: holdout/h1_ridgeline/documents/applications/A-2077
+  format: pdf
+  title: One-line diagram notes - Cinder Brook Solar
+  org: designer
+  date: '2027-01-12'
+  file: SLD-2077.pdf
+  body: |
+    ## Notes to diagram, sheet 1 of 1
+    1. Connection voltage 12.47 kV, feeder F-21, line section LS-7.
+    2. Protection: relay Model T-80 at the point of connection.
+    3. Generation: 3 x Voltaris VP-900 inverters.
+- id: PS-2077
+  folder: holdout/h1_ridgeline/documents/applications/A-2077
+  format: pdf
+  title: Relay settings sheet - Cinder Brook Solar
+  org: designer
+  date: '2027-01-12'
+  file: PS-2077.pdf
+  body: |
+    ## Settings
+    Relay Model T-80, settings revision A. Phase overcurrent pickup 1.2 x rated. Reverse power trip 5 percent.
+- id: SC-2077
+  folder: holdout/h1_ridgeline/documents/applications/A-2077
+  format: pdf
+  title: Land agreement - Cinder Brook Solar
+  org: app4
+  date: '2027-01-05'
+  file: SC-2077.pdf
+  body: |
+    ## Premises
+    The landowner grants the developer use of Parcels P-41, P-42 and P-43 for the Cinder Brook Solar project and its connection facilities for a term of thirty (30) years.
+- id: DEED-P44
+  folder: holdout/h1_ridgeline/documents/land
+  format: pdf
+  title: Quitclaim deed - Parcel P-44
+  org: records
+  date: '2009-05-08'
+  file: DEED-P44.pdf
+  body: |
+    ## Quitclaim deed
+    Recorded 8 May 2009, Deed Book 702, Page 15.
+    The grantor conveys the land known as Parcel P-44 as shown on the plat recorded as PL-77 in Plat Book 9, Page 22, subject to easements of record.
+- id: PL-77
+  folder: holdout/h1_ridgeline/documents/land
+  format: pdf
+  title: Plat - Ridgeline tract (original)
+  org: records
+  date: '2005-02-02'
+  file: PL-77.pdf
+  body: |
+    ## Plat PL-77
+    Recorded 2 February 2005, Plat Book 9, Page 22. This plat has been superseded by re-plat PL-77R, recorded 19 November 2010.
+    ## Easements shown
+    | Reference | Description |
+    | --- | --- |
+    | INS-8812 | Gas gathering easement, 25 ft wide, along the southern boundary |
+    | INS-8800 | Access easement across the whole of Lot 44 |
+- id: PL-77R
+  folder: holdout/h1_ridgeline/documents/land
+  format: pdf
+  title: Plat - Ridgeline tract (re-plat)
+  org: records
+  date: '2010-11-19'
+  file: PL-77R.pdf
+  body: |
+    ## Plat PL-77R
+    Recorded 19 November 2010, Plat Book 10, Page 4. Supersedes plat PL-77.
+    ## Easements shown
+    | Reference | Description |
+    | --- | --- |
+    | INS-8812 | Gas gathering easement, 25 ft wide, along the southern boundary, Station 0+00 to Station 6+00 |
+
+    The access easement INS-8800 shown on PL-77 was vacated by the re-plat and is not shown here.
+- id: INS-8812
+  folder: holdout/h1_ridgeline/documents/land
+  format: pdf
+  title: Gas gathering easement - Tamarack Gas Gathering Co.
+  org: records
+  date: '2005-01-06'
+  file: INS-8812.pdf
+  body: |
+    ## Grant
+    Recorded 6 January 2005, Instrument INS-8812. The owner grants to Tamarack Gas Gathering Co. an easement twenty-five (25) feet wide along the southern boundary of the land later platted as Lot 44, Station 0+00 to Station 6+00. No overhead line shall be placed within the easement strip without the consent of the holder.
+    ## Release
+    The holder may release any portion of the strip by recorded partial release.
+- id: REL-8812-B
+  folder: holdout/h1_ridgeline/documents/land
+  format: pdf
+  title: Partial release of Instrument INS-8812
+  org: gather
+  date: '2014-06-14'
+  file: REL-8812-B.pdf
+  body: |
+    ## Partial release
+    Recorded 14 June 2014, Instrument REL-8812-B. Tamarack Gas Gathering Co. releases the portion of the easement strip granted by Instrument INS-8812 lying between Station 2+00 and Station 5+00.
+- id: S-12
+  folder: holdout/h1_ridgeline/documents/studies
+  format: pdf
+  title: Line section LS-7 hosting capacity study
+  org: planning
+  date: '2026-04-20'
+  file: S-12.pdf
+  body: |
+    ## Scope
+    This study assesses the generation hosting capacity of line section LS-7 of feeder F-21.
+    ## Result
+    The hosting capacity of line section LS-7 is 5.0 MW with the existing network. This study reflects the connection queue as at 20 April 2026.
+- id: CORR-2010-A
+  folder: holdout/h1_ridgeline/documents/queue
+  format: pdf
+  title: Acknowledgement of application - Q-2010
+  org: operator
+  date: '2026-04-24'
+  file: CORR-2010-A.pdf
+  body: |
+    Re: Queue position Q-2010, line section LS-7, 0.9 MW. The operator confirms queue entry on 20 April 2026. The application is active.

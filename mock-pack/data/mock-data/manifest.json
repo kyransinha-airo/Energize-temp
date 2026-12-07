@@ -1,0 +1,517 @@
+{
+  "pack": "uc10-energize",
+  "documents": [
+    {
+      "id": "CNS-1042-01",
+      "file": "upload-batches/main/batch-1/CNS-1042-01.pdf",
+      "title": "Consent letter - pipeline easement INS-5520",
+      "date": "2027-01-07",
+      "format": "pdf",
+      "pages": 1
+    },
+    {
+      "id": "CNS-1042-02",
+      "file": "upload-batches/VS-08/batch-1/CNS-1042-02.pdf",
+      "title": "Consent letter - pipeline easement INS-5520",
+      "date": "2027-01-07",
+      "format": "pdf",
+      "pages": 1
+    },
+    {
+      "id": "CORR-0871-A",
+      "file": "documents/queue/CORR-0871-A.pdf",
+      "title": "Request to withdraw - Q-0871",
+      "date": "2026-02-27",
+      "format": "pdf",
+      "pages": 1
+    },
+    {
+      "id": "CORR-0988-A",
+      "file": "documents/queue/CORR-0988-A.pdf",
+      "title": "Acknowledgement of application - Q-0988",
+      "date": "2026-10-06",
+      "format": "pdf",
+      "pages": 1
+    },
+    {
+      "id": "CORR-1003-A",
+      "file": "documents/queue/CORR-1003-A.pdf",
+      "title": "Request to suspend review - Q-1003",
+      "date": "2026-11-02",
+      "format": "pdf",
+      "pages": 1
+    },
+    {
+      "id": "CORR-1003-B",
+      "file": "documents/queue/CORR-1003-B.pdf",
+      "title": "Request to withdraw - Q-1003",
+      "date": "2026-11-12",
+      "format": "pdf",
+      "pages": 1
+    },
+    {
+      "id": "CORR-1003-C",
+      "file": "scenarios/VS-04/documents/queue/CORR-1003-C.pdf",
+      "title": "Confirmation of withdrawal - Q-1003",
+      "date": "2026-12-23",
+      "format": "pdf",
+      "pages": 1
+    },
+    {
+      "id": "CORR-2010-A",
+      "file": "holdout/h1_ridgeline/documents/queue/CORR-2010-A.pdf",
+      "title": "Acknowledgement of application - Q-2010",
+      "date": "2026-04-24",
+      "format": "pdf",
+      "pages": 1
+    },
+    {
+      "id": "DEED-P18",
+      "file": "documents/land/DEED-P18.pdf",
+      "title": "Warranty deed - Parcel P-18",
+      "date": "2011-06-14",
+      "format": "pdf",
+      "pages": 1
+    },
+    {
+      "id": "DEED-P21",
+      "file": "scenarios/VS-06/documents/land/DEED-P21.pdf",
+      "title": "Warranty deed - Parcel P-21",
+      "date": "2015-04-04",
+      "format": "pdf",
+      "pages": 1
+    },
+    {
+      "id": "DEED-P44",
+      "file": "holdout/h1_ridgeline/documents/land/DEED-P44.pdf",
+      "title": "Quitclaim deed - Parcel P-44",
+      "date": "2009-05-08",
+      "format": "pdf",
+      "pages": 1
+    },
+    {
+      "id": "EQ-1042",
+      "file": "documents/applications/A-1042/EQ-1042.pdf",
+      "title": "Equipment specification - Larkfield Ridge Solar and Storage Project",
+      "date": "2026-11-20",
+      "format": "pdf",
+      "pages": 2
+    },
+    {
+      "id": "EQ-1060",
+      "file": "scenarios/VS-01/documents/applications/A-1060/EQ-1060.pdf",
+      "title": "Equipment specification - Quarry Hill Solar Project",
+      "date": "2026-12-08",
+      "format": "pdf",
+      "pages": 1
+    },
+    {
+      "id": "EQ-1061",
+      "file": "scenarios/VS-05/documents/applications/A-1061/EQ-1061.pdf",
+      "title": "Equipment specification - Marsh Lane Solar Project",
+      "date": "2026-12-08",
+      "format": "pdf",
+      "pages": 1
+    },
+    {
+      "id": "EQ-2077",
+      "file": "holdout/h1_ridgeline/documents/applications/A-2077/EQ-2077.pdf",
+      "title": "Inverter and generator data sheet - Cinder Brook Solar",
+      "date": "2027-01-12",
+      "format": "pdf",
+      "pages": 1
+    },
+    {
+      "id": "FEE-1042",
+      "file": "documents/applications/A-1042/FEE-1042.pdf",
+      "title": "Application fee receipt - A-1042",
+      "date": "2026-12-11",
+      "format": "pdf",
+      "pages": 1
+    },
+    {
+      "id": "FEE-1060",
+      "file": "scenarios/VS-01/documents/applications/A-1060/FEE-1060.pdf",
+      "title": "Application fee receipt - A-1060",
+      "date": "2026-12-08",
+      "format": "pdf",
+      "pages": 1
+    },
+    {
+      "id": "FEE-1061",
+      "file": "scenarios/VS-05/documents/applications/A-1061/FEE-1061.pdf",
+      "title": "Application fee receipt - A-1061",
+      "date": "2026-12-08",
+      "format": "pdf",
+      "pages": 1
+    },
+    {
+      "id": "INS-3990",
+      "file": "documents/land/INS-3990.pdf",
+      "title": "Road easement - Parcel P-18A",
+      "date": "1998-06-03",
+      "format": "pdf",
+      "pages": 1
+    },
+    {
+      "id": "INS-4107",
+      "file": "documents/land/INS-4107.pdf",
+      "title": "Drainage easement - Lot 18 eastern boundary",
+      "date": "2004-03-09",
+      "format": "pdf",
+      "pages": 1
+    },
+    {
+      "id": "INS-5520",
+      "file": "documents/land/INS-5520.pdf",
+      "title": "Pipeline easement - Corvane Midstream Pipeline Co.",
+      "date": "2006-08-22",
+      "format": "pdf",
+      "pages": 2
+    },
+    {
+      "id": "INS-6001",
+      "file": "scenarios/VS-06/documents/land/INS-6001.pdf",
+      "title": "Drainage easement - Lot 21 northern boundary",
+      "date": "2015-03-18",
+      "format": "pdf",
+      "pages": 1
+    },
+    {
+      "id": "INS-8812",
+      "file": "holdout/h1_ridgeline/documents/land/INS-8812.pdf",
+      "title": "Gas gathering easement - Tamarack Gas Gathering Co.",
+      "date": "2005-01-06",
+      "format": "pdf",
+      "pages": 1
+    },
+    {
+      "id": "LTR-1042-01",
+      "file": "preloaded/phase_b/LTR-1042-01.pdf",
+      "title": "Deficiency letter - application A-1042",
+      "date": "2026-12-21",
+      "format": "pdf",
+      "pages": 1
+    },
+    {
+      "id": "PL-331",
+      "file": "documents/land/PL-331.pdf",
+      "title": "Plat - Ashgrove re-plat, Lots 18 and 18A",
+      "date": "2007-02-12",
+      "format": "pdf",
+      "pages": 1
+    },
+    {
+      "id": "PL-410",
+      "file": "scenarios/VS-06/documents/land/PL-410.pdf",
+      "title": "Plat - Millbrook subdivision, Lot 21",
+      "date": "2015-03-20",
+      "format": "pdf",
+      "pages": 1
+    },
+    {
+      "id": "PL-77",
+      "file": "holdout/h1_ridgeline/documents/land/PL-77.pdf",
+      "title": "Plat - Ridgeline tract (original)",
+      "date": "2005-02-02",
+      "format": "pdf",
+      "pages": 1
+    },
+    {
+      "id": "PL-77R",
+      "file": "holdout/h1_ridgeline/documents/land/PL-77R.pdf",
+      "title": "Plat - Ridgeline tract (re-plat)",
+      "date": "2010-11-19",
+      "format": "pdf",
+      "pages": 1
+    },
+    {
+      "id": "PS-1042-R1",
+      "file": "upload-batches/main/batch-1/PS-1042-R1.pdf",
+      "title": "Protection settings - Larkfield Ridge",
+      "date": "2027-01-06",
+      "format": "pdf",
+      "pages": 1
+    },
+    {
+      "id": "PS-1042-R2",
+      "file": "upload-batches/VS-08/batch-1/PS-1042-R2.pdf",
+      "title": "Protection settings - Larkfield Ridge",
+      "date": "2027-01-06",
+      "format": "pdf",
+      "pages": 1
+    },
+    {
+      "id": "PS-1060",
+      "file": "scenarios/VS-01/documents/applications/A-1060/PS-1060.pdf",
+      "title": "Protection settings - Quarry Hill Solar Project",
+      "date": "2026-12-08",
+      "format": "pdf",
+      "pages": 1
+    },
+    {
+      "id": "PS-1061",
+      "file": "scenarios/VS-05/documents/applications/A-1061/PS-1061.pdf",
+      "title": "Protection settings - Marsh Lane Solar Project",
+      "date": "2026-12-08",
+      "format": "pdf",
+      "pages": 1
+    },
+    {
+      "id": "PS-2077",
+      "file": "holdout/h1_ridgeline/documents/applications/A-2077/PS-2077.pdf",
+      "title": "Relay settings sheet - Cinder Brook Solar",
+      "date": "2027-01-12",
+      "format": "pdf",
+      "pages": 1
+    },
+    {
+      "id": "REL-3990-A",
+      "file": "documents/land/REL-3990-A.pdf",
+      "title": "Release of road easement INS-3990",
+      "date": "2012-10-02",
+      "format": "pdf",
+      "pages": 1
+    },
+    {
+      "id": "REL-8812-B",
+      "file": "holdout/h1_ridgeline/documents/land/REL-8812-B.pdf",
+      "title": "Partial release of Instrument INS-8812",
+      "date": "2014-06-14",
+      "format": "pdf",
+      "pages": 1
+    },
+    {
+      "id": "RESP-1042-01",
+      "file": "upload-batches/main/batch-1/RESP-1042-01.pdf",
+      "title": "Response to deficiency letter - A-1042",
+      "date": "2027-01-08",
+      "format": "pdf",
+      "pages": 1
+    },
+    {
+      "id": "RESP-1042-02",
+      "file": "upload-batches/VS-08/batch-1/RESP-1042-02.pdf",
+      "title": "Response to deficiency letter - A-1042",
+      "date": "2027-01-08",
+      "format": "pdf",
+      "pages": 1
+    },
+    {
+      "id": "S-02",
+      "file": "documents/studies/S-02.pdf",
+      "title": "Line section LS-1 hosting capacity study",
+      "date": "2025-05-12",
+      "format": "pdf",
+      "pages": 1
+    },
+    {
+      "id": "S-05",
+      "file": "documents/studies/S-05.pdf",
+      "title": "Line section LS-3 hosting capacity study (earlier)",
+      "date": "2024-10-09",
+      "format": "pdf",
+      "pages": 1
+    },
+    {
+      "id": "S-07",
+      "file": "documents/studies/S-07.pdf",
+      "title": "Line section LS-3 hosting capacity study",
+      "date": "2026-06-18",
+      "format": "pdf",
+      "pages": 2
+    },
+    {
+      "id": "S-09",
+      "file": "documents/studies/S-09.pdf",
+      "title": "Line section LS-4 hosting capacity study",
+      "date": "2026-03-30",
+      "format": "pdf",
+      "pages": 1
+    },
+    {
+      "id": "S-12",
+      "file": "holdout/h1_ridgeline/documents/studies/S-12.pdf",
+      "title": "Line section LS-7 hosting capacity study",
+      "date": "2026-04-20",
+      "format": "pdf",
+      "pages": 1
+    },
+    {
+      "id": "SC-1042",
+      "file": "documents/applications/A-1042/SC-1042.pdf",
+      "title": "Site lease agreement - Larkfield Ridge",
+      "date": "2026-09-15",
+      "format": "pdf",
+      "pages": 2
+    },
+    {
+      "id": "SC-1060",
+      "file": "scenarios/VS-01/documents/applications/A-1060/SC-1060.pdf",
+      "title": "Site lease - Quarry Hill Solar Project",
+      "date": "2026-12-08",
+      "format": "pdf",
+      "pages": 1
+    },
+    {
+      "id": "SC-1061",
+      "file": "scenarios/VS-05/documents/applications/A-1061/SC-1061.pdf",
+      "title": "Site lease - Marsh Lane Solar Project",
+      "date": "2026-12-08",
+      "format": "pdf",
+      "pages": 1
+    },
+    {
+      "id": "SC-2077",
+      "file": "holdout/h1_ridgeline/documents/applications/A-2077/SC-2077.pdf",
+      "title": "Land agreement - Cinder Brook Solar",
+      "date": "2027-01-05",
+      "format": "pdf",
+      "pages": 1
+    },
+    {
+      "id": "SLD-1042",
+      "file": "documents/applications/A-1042/SLD-1042.pdf",
+      "title": "Single-line diagram with notes - Larkfield Ridge",
+      "date": "2026-12-02",
+      "format": "pdf",
+      "pages": 1
+    },
+    {
+      "id": "SLD-1042-C",
+      "file": "upload-batches/VS-08/batch-1/SLD-1042-C.pdf",
+      "title": "Single-line diagram with notes - Larkfield Ridge (revision C)",
+      "date": "2027-01-05",
+      "format": "pdf",
+      "pages": 1
+    },
+    {
+      "id": "SLD-1060",
+      "file": "scenarios/VS-01/documents/applications/A-1060/SLD-1060.pdf",
+      "title": "Single-line diagram notes - Quarry Hill Solar Project",
+      "date": "2026-12-08",
+      "format": "pdf",
+      "pages": 1
+    },
+    {
+      "id": "SLD-1061",
+      "file": "scenarios/VS-05/documents/applications/A-1061/SLD-1061.pdf",
+      "title": "Single-line diagram notes - Marsh Lane Solar Project",
+      "date": "2026-12-08",
+      "format": "pdf",
+      "pages": 1
+    },
+    {
+      "id": "SLD-2077",
+      "file": "holdout/h1_ridgeline/documents/applications/A-2077/SLD-2077.pdf",
+      "title": "One-line diagram notes - Cinder Brook Solar",
+      "date": "2027-01-12",
+      "format": "pdf",
+      "pages": 1
+    },
+    {
+      "id": "TS-2.1",
+      "file": "documents/tariff/TS-2.1.txt",
+      "title": "Tariff section 2.1",
+      "date": "",
+      "format": "txt",
+      "pages": 1
+    },
+    {
+      "id": "TS-2.2",
+      "file": "documents/tariff/TS-2.2.txt",
+      "title": "Tariff section 2.2",
+      "date": "",
+      "format": "txt",
+      "pages": 1
+    },
+    {
+      "id": "TS-3.1",
+      "file": "documents/tariff/TS-3.1.txt",
+      "title": "Tariff section 3.1",
+      "date": "",
+      "format": "txt",
+      "pages": 1
+    },
+    {
+      "id": "TS-3.2",
+      "file": "documents/tariff/TS-3.2.txt",
+      "title": "Tariff section 3.2",
+      "date": "",
+      "format": "txt",
+      "pages": 1
+    },
+    {
+      "id": "TS-3.3",
+      "file": "documents/tariff/TS-3.3.txt",
+      "title": "Tariff section 3.3",
+      "date": "",
+      "format": "txt",
+      "pages": 1
+    },
+    {
+      "id": "TS-4.1",
+      "file": "documents/tariff/TS-4.1.txt",
+      "title": "Tariff section 4.1",
+      "date": "",
+      "format": "txt",
+      "pages": 1
+    },
+    {
+      "id": "TS-4.2",
+      "file": "documents/tariff/TS-4.2.txt",
+      "title": "Tariff section 4.2",
+      "date": "",
+      "format": "txt",
+      "pages": 1
+    },
+    {
+      "id": "TS-4.3",
+      "file": "documents/tariff/TS-4.3.txt",
+      "title": "Tariff section 4.3",
+      "date": "",
+      "format": "txt",
+      "pages": 1
+    },
+    {
+      "id": "TS-4.4",
+      "file": "documents/tariff/TS-4.4.txt",
+      "title": "Tariff section 4.4",
+      "date": "",
+      "format": "txt",
+      "pages": 1
+    },
+    {
+      "id": "TS-5.1",
+      "file": "documents/tariff/TS-5.1.txt",
+      "title": "Tariff section 5.1",
+      "date": "",
+      "format": "txt",
+      "pages": 1
+    },
+    {
+      "id": "TS-5.2",
+      "file": "documents/tariff/TS-5.2.txt",
+      "title": "Tariff section 5.2",
+      "date": "",
+      "format": "txt",
+      "pages": 1
+    },
+    {
+      "id": "TS-6.1",
+      "file": "documents/tariff/TS-6.1.txt",
+      "title": "Tariff section 6.1",
+      "date": "",
+      "format": "txt",
+      "pages": 1
+    },
+    {
+      "id": "TS-6.2",
+      "file": "documents/tariff/TS-6.2.txt",
+      "title": "Tariff section 6.2",
+      "date": "",
+      "format": "txt",
+      "pages": 1
+    }
+  ]
+}
